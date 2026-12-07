@@ -1,9 +1,9 @@
 {
-  "content_hash": "sha256:d33ea3a3418c71738ae7d1db73eb1aa0b56dc2696a4ca81f741aa0854927e517",
-  "etag": "W/\"c8ec8ea420d16483144edeabf7231950\"",
+  "content_hash": "sha256:919cd96d701e8efca1de81fb7f6e161f6b11c02133c4128d7a3661c920c96303",
+  "etag": "W/\"51f46155b1756b56ac945c81bc2e0e27\"",
   "generation": {
     "at": "2026-11-09",
-    "content_hash": "sha256:4c077e1b69fb68f183e732f404ed96b8110b8156114dddfcea87b01c997aaf71",
+    "content_hash": "sha256:3624298e1a879572c38be189e06e06a48567852093bbb3bf44f5764800262ead",
     "generator": "civic_repo_gen/0.1.0",
     "source_snapshot": {
       "boundaries": "2026-11-09",
@@ -34,7 +34,7 @@
       }
     ],
     "validated": {
-      "at": "2026-11-09",
+      "at": "2026-12-07",
       "by": "civic-verify-bot",
       "method": "source-fetched"
     },
